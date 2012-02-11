@@ -1,0 +1,6 @@
+Welcome to the lsd wiki!
+
+== This is a test ==
+Another test.
+
+[[A link to a different page]]
