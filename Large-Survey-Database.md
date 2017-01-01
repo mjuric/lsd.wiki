@@ -1,6 +1,3 @@
-Large Survey Database
-=====================
-
 Quick Links
 -----------
 
