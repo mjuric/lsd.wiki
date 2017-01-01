@@ -23,7 +23,7 @@ Sources and Release Notes
  * Always [available on github](http://github.com/mjuric/lsd), but see below for setup instructions and prerequisites
  * [Release Notes, v0.5.0 (Transactions)](Release-Notes-v0.5.0)
  * [Release Notes, v0.5.3 (lsd-import and lsd-admin)](Release-Notes-v0.5.3)
- * [Release Notes, v0.5.4 (Remote Database Access)](ReleaseNotes_0_5_4)
+ * [Release Notes, v0.5.4 (Remote Database Access)](Release-Notes-v0.5.4)
  * [Release Notes, v0.5.5 (User-Defined Functions)](ReleaseNotes_0_5_5)
 
 Mailing list
