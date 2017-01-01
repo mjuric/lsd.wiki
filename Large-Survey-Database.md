@@ -15,7 +15,7 @@ Installing
 wget -N -nv http://lsddb.org/go.sh && bash go.sh
 ```
 
-See here for [more detailed instructions](LSDWebInstaller).
+See here for [more detailed instructions](LSD-Web-Installer-and-Updater).
 
 Sources and Release Notes
 -------------------------
