@@ -1,7 +1,7 @@
 Quick Links
 -----------
 
- * [Large Survey Database Python API and Reference](LargeSurveyDatabaseAPI)
+ * [Large Survey Database Python API and Reference](LSD-API-and-Reference)
  * [schemas of various tables](LSDTableSchemas)
  * [Frequently Asked Questions](LSDDevFAQ)
  * [Future Concepts](LSDFutureConcepts)
