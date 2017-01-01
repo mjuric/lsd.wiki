@@ -10,17 +10,17 @@ The data types are the [http://docs.scipy.org/doc/numpy/reference/arrays.dtypes.
 
 Commonly used pseudocols. Use these when writing general-purpose queries and code that needs to be catalog-agnostic (e.g., positional cross-matching). If given without specifying the table (e.g., as just _LON, as opposed to ps1_det._LON), the columns refer to the primary ("root") table of the query.
 
- '''{{{_ID}}}''':: Primary key of the primary table. If given as {{{table._ID}}}, gives the primary key of table '{{{table}}}'
- '''{{{_LON}}}''':: Longitude key column, if any. This is typically an alias for R.A.
- '''{{{_LAT}}}''':: Latitude key column, if any. This is typically an alias for declination
- '''{{{_TIME}}}''':: Temporal key column, if any. This is typically an alias to {{{mjd_obs}}} or equivalent (see the PS1 tables below).
- '''{{{_EXP}}}''':: Exposure key column, if any. This is typically an alias to {{{exp_id}}} or equivalent (see the PS1 tables below).
+* '''{{{_ID}}}''':: Primary key of the primary table. If given as {{{table._ID}}}, gives the primary key of table '{{{table}}}'
+* '''{{{_LON}}}''':: Longitude key column, if any. This is typically an alias for R.A.
+* '''{{{_LAT}}}''':: Latitude key column, if any. This is typically an alias for declination
+* '''{{{_TIME}}}''':: Temporal key column, if any. This is typically an alias to {{{mjd_obs}}} or equivalent (see the PS1 tables below).
+* '''{{{_EXP}}}''':: Exposure key column, if any. This is typically an alias to {{{exp_id}}} or equivalent (see the PS1 tables below).
 
 Some "low level" pseudocols, not intended for general use, but sometimes useful when developing or debugging:
- '''{{{_ROWIDX}}}''':: 0-based index of the row as stored in a file.
- '''{{{_CELLID}}}''':: The 64bit cell id where the row of the result set was computed.
- '''{{{_ROWID}}}''':: A 64bit ID unique to a particular row within a table. Currently equal to _CELLID + _ROWIDX.
- '''{{{_ROWNUM}}}''':: Numbers the records within a result set '''''of each cell'''''. E.g., the first row has {{{_ROWNUM}}}=1, the second {{{_ROWNUM}}}=2, etc, but in the complete result set there will be as many {{{_ROWNUM}}}=1 rows as there are (non-empty) cells.
+* '''{{{_ROWIDX}}}''':: 0-based index of the row as stored in a file.
+* '''{{{_CELLID}}}''':: The 64bit cell id where the row of the result set was computed.
+* '''{{{_ROWID}}}''':: A 64bit ID unique to a particular row within a table. Currently equal to _CELLID + _ROWIDX.
+* '''{{{_ROWNUM}}}''':: Numbers the records within a result set '''''of each cell'''''. E.g., the first row has {{{_ROWNUM}}}=1, the second {{{_ROWNUM}}}=2, etc, but in the complete result set there will be as many {{{_ROWNUM}}}=1 rows as there are (non-empty) cells.
 
 ## SDSS
 
