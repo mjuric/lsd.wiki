@@ -1,4 +1,4 @@
-*** NOTE: This wiki has just been moved from an older installation of Trac, so it's likely there are errors in the markup, broken links, etc. ***
+***NOTE: This wiki has just been moved from an older installation of Trac, so it's likely there are errors in the markup, broken links, etc.***
 
 Quick Links
 -----------
