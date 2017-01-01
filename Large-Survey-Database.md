@@ -3,7 +3,7 @@ Quick Links
 
  * [Large Survey Database Python API and Reference](LSD-API-and-Reference)
  * [schemas of various tables](Schemas-of-commonly-used-tables)
- * [Frequently Asked Questions](LSDDevFAQ)
+ * [Frequently Asked Questions](Frequently-Asked-Questions)
  * [Future Concepts](LSDFutureConcepts)
  * [LSD internals for developers](LSDInternals)
  * [AAS 217 LSD poster](http://mwscience.net/trac/attachment/wiki/LargeSurveyDatabase/AAS-LSD.pdf)
